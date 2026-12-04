@@ -1,6 +1,6 @@
 cask "runtray" do
-  version "1.0.1"
-  sha256 "c82f82effce58536c90baf013df6fe667f0fea387d86f590fe8bc8d24019721b"
+  version "1.0.2"
+  sha256 "d21263600707c1869bb51f467d21c18b5ed31a0ebc6bae87ad5be240c565f67c"
 
   url "https://areko.app/runtray/download/Runtray-#{version}.dmg"
   name "Runtray"
